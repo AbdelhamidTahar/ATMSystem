@@ -1,0 +1,17 @@
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.lib
+*.tlog
+*.log
+*.recipe
